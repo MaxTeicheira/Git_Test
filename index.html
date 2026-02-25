@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResearchKit</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #1a1a2e;
+      background: #f8f9fa;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: #fff;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.2rem; opacity: 0.85; max-width: 600px; margin: 0 auto; }
+    .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .card h3 { margin-bottom: 0.5rem; color: #0f3460; }
+    pre {
+      background: #1a1a2e;
+      color: #e0e0e0;
+      padding: 1.25rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+    code { color: #7ec8e3; }
+    .cta {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.75rem 1.5rem;
+      background: #0f3460;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .cta:hover { background: #16213e; }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #888;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ResearchKit</h1>
+    <p>A lightweight CLI tool for organizing, searching, and managing your research papers and notes.</p>
+  </header>
+
+  <div class="container">
+    <section class="features">
+      <div class="card">
+        <h3>Import</h3>
+        <p>Add papers from PDF files, BibTeX entries, or DOI links. Metadata is extracted automatically.</p>
+      </div>
+      <div class="card">
+        <h3>Search</h3>
+        <p>Full-text search across your entire library. Find any paper by content, author, or keyword.</p>
+      </div>
+      <div class="card">
+        <h3>Organize</h3>
+        <p>Tag and categorize papers into collections. Keep your reading list structured and accessible.</p>
+      </div>
+      <div class="card">
+        <h3>Cite</h3>
+        <p>Generate formatted citation lists in APA, MLA, or Chicago style with a single command.</p>
+      </div>
+    </section>
+
+    <h2>Get Started</h2>
+    <pre><code>pip install researchkit
+
+researchkit add paper.pdf --tags "machine-learning"
+researchkit search "attention mechanism"
+researchkit cite --format apa > references.txt</code></pre>
+
+    <a class="cta" href="https://github.com/maxteicheira/researchkit">View on GitHub</a>
+  </div>
+
+  <footer>
+    <p>ResearchKit &mdash; MIT License</p>
+  </footer>
+</body>
+</html>
